@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Models — large binary files, never commit these
+models/*.gguf
+models/*.bin
+models/*.onnx
+
+# MLflow
+mlruns/
+
+# Benchmark outputs
+benchmarks/*.json
+
+# Environment
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
