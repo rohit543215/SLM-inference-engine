@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h2>My Todo List</h2>
+        <i class="fa fa-list-ul"></i>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div id="todo-container" class="container">
+            <!-- Tasks will be dynamically added here -->
+        </div>
+
+        <!-- Statistics Section -->
+        <section class="statistics-section">
+            <p>Total: <span id="total-todos">0</span></p>
+            <p>Completed: <span id="completed-todos">0</span></p>
+            <p>Pending: <span id="pending-todos">0</span></p>
+        </section>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button>All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <span id="items-left">0</span>/<span id="total-todos">0</span>
+        <button type="button" onclick="clearCompletedTodos()">Clear Completed</button>
+    </footer>
+
+    <!-- Empty State Message -->
+    <div id="empty-state-message">No tasks yet!</div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

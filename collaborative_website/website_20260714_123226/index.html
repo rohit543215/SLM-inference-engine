@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Counter -->
+        <h2>Counter</h2>
+        <button id="increment">+</button>
+        <span id="counter">0</span>
+        <button id="decrement">-</button>
+
+        <!-- Todo List -->
+        <h2>Todo List</h2>
+        <input type="text" id="todoInput">
+        <button onclick="addTodo()">Add</button>
+        <ul id="todoList"></ul>
+
+        <!-- Real-time Clock -->
+        <h2>Real-Time Clock</h2>
+        <div id="clock"></div>
+
+        <!-- Responsive Design -->
+        <style>
+            @media (max-width: 600px) {
+                body, html {
+                    margin: 0;
+                    padding: 0;
+                    height: 100vh;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+        </style>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
